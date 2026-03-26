@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Update Topic</title>
+</head>
+<body>
+    <center>
+        <h1>Update Topic</h1>
+
+        <form method="POST">
+            {% csrf_token %}
+            {{ ETFO.as_p }}
+            <button type="submit">Update</button>
+        </form>
+
+        <br><br>
+
+        <!-- Back button -->
+        <a href="{% url 'display_topic' %}">Back to Topics</a>
+
+    </center>
+</body>
+</html>

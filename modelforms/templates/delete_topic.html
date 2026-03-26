@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Delete Topic</title>
+</head>
+<body>
+    <center>
+        <h1>Delete Topic</h1>
+
+        <form method="POST">
+            {% csrf_token %}
+            <!-- {{ ETFO.as_p }} -->
+            <button type="submit">Yes Delete</button>
+        </form>
+
+        <br><br>
+        <a href="{% url 'display_topic' %}">Cancel</a>
+
+    </center>
+</body>
+</html>
